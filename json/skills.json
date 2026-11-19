@@ -15,6 +15,14 @@
         {
             "category": "Lenguajes",
             "skills": "Python, JavaScript, Java, PHP, SQL, Tipado Fuerte"
+        },
+        {
+            "category": "Testing",
+            "skills": "Postman, Selenium, QA Manual"
+        },
+        {
+            "category": "Fullstack",
+            "skills": "Python, REST APIs, SQL, PostgreSQL, React Native, Expo, Vue, Django"
         }
     ],
     "EN": [
@@ -33,6 +41,14 @@
         {
             "category": "Languages",
             "skills": "Python, JavaScript, Java (Strongly Typed), PHP, SQL"
+        },
+        {
+            "category": "Testing",
+            "skills": "Postman, Selenium, Manual QA"
+        },
+        {
+            "category": "Fullstack",
+            "skills": "Python, REST APIs, SQL, PostgreSQL, React Native, Expo, Vue, Django"
         }
     ]
 }
