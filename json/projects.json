@@ -1,15 +1,37 @@
 {
     "ES": [
         {
+            "title": "Sistema extensible de monitoreo aéreo de fauna costera",
+            "tech": "Django, Vue 3, Leaflet, Docker",
+            "year": "2026",
+            "tasks": [
+                "Diseñé, implementé y validé una plataforma web full-stack para automatizar censos aéreos de fauna costera.",
+                "Eliminé la dependencia de scripts y herramientas externas unificando en un solo entorno la carga de campañas, detección automática en segundo plano, georreferenciación y visualización en un mapa.",
+                "Incorporé auditoría visual interactiva, corrección de ubicación GPS/costa y gráficos comparativos para asegurar conteos confiables y comparar campañas de forma rápida.",
+                "Habilité la extensibilidad del sistema permitiendo a terceros cargar sus propios modelos de detección para nuevas especies o campañas sin modificar el código."
+            ]
+        },
+        {
             "title": "Página web del Coro de la Universidad Nacional del Sur",
             "tech": "PHP, WordPress \\href{http://coro.uns.edu.ar/}{\\underline{(coro.uns.edu.ar)}}",
             "year": "2026",
             "tasks": [
-                "Rediseñé y modernizé el portal web institucional con PHP/WordPress, renovando la identidad digital de una organización de 50+ integrantes."
+                "Rediseñé y modernicé el portal web institucional con PHP/WordPress, renovando la identidad digital de una organización de 50+ integrantes."
             ]
         }
     ],
     "EN": [
+        {
+            "title": "Extensible Aerial Coastal Wildlife Monitoring System",
+            "tech": "Django, Vue 3, Leaflet, Docker",
+            "year": "2026",
+            "tasks": [
+                "Designed, built, and validated a full-stack web platform automating aerial coastal wildlife surveys.",
+                "Replaced fragmented scripts and external tools by unifying campaign uploads, non-blocking automated detection, georeferencing, and map exploration in a single platform.",
+                "Delivered interactive visual auditing, GPS/coastline position correction, and comparative analytics so specialists can verify counts and compare surveys in minutes.",
+                "Enabled long-term extensibility by allowing researchers to plug in their own detection models for new species or surveys with zero code changes."
+            ]
+        },
         {
             "title": "National University of the South Choir Website",
             "tech": "PHP, WordPress \\href{http://coro.uns.edu.ar/}{\\underline{(coro.uns.edu.ar)}}",

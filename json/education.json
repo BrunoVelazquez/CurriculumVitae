@@ -2,18 +2,18 @@
     "EN": [
         {
             "name": "National University of the South",
-            "start": "Expected Graduation: 2026",
+            "start": "December 2026",
             "finish": "",
-            "info": "Information Systems Engineering (97\\% completed)",
+            "info": "Information Systems Engineering",
             "place": "Bahía Blanca, Buenos Aires, Argentina"
         }
     ],
     "ES": [
         {
             "name": "Universidad Nacional del Sur",
-            "start": "Graduación esperada: 2026",
+            "start": "Diciembre 2026",
             "finish": "",
-            "info": "Ingeniería en Sistemas de Información (97\\% completado)",
+            "info": "Ingeniería en Sistemas de Información",
             "place": "Bahía Blanca, Buenos Aires"
         }
     ]
